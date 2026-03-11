@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+        
+            font-family: Arial, sans-serif;
+            background-color: #e20808;
+        }
+
+        header {
+            background-color: #222;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #444;
+            text-align: center;
+            padding: 10px;
+        }
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: yellow;
+        }
+        section {
+            padding: 30px;
+            background-color: white;
+            margin: 20px;
+            border-radius: 8px;
+        }
+        .skills div {
+            background-color: #ddd;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        .gallery img {
+            width: 200px;
+            margin: 10px;
+            border-radius: 10px;
+        }
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: teal;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: darkcyan;
+        }
+
+        input, textarea {
+            width: 300px;
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+<!-- HEADER -->
+<header>
+    <h1>BUILD WITH HARSHIL</h1>
+    <p>HTML + CSS + JavaScript Project
+    </p>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        HELLO! I AM STUDENT LEARNING MINI Project
+        USING JAVASCRIPT HTML AND CSS .
+        AND MY NAME IS HARSHIL.
+    </p>
+
+    <button onclick="showMessage()">Click Me</button>
+</section>
+<!-- SKILLS -->
+<section id="skills">
+    <h2>My Skills</h2>
+
+    <div class="skills">
+        <div>HTML</div>
+        <div>CSS</div>
+        <div>JavaScript</div>
+        <div>Java Basics</div>
+    </div>
+</section>
+<!-- GALLERY -->
+<section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+        <img src="">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBpai6jb7mmpcBa23u2RvRks7UXjAwe0cxew&s">
+        <img src="https://w0.peakpx.com/wallpaper/282/383/HD-wallpaper-eren-jaeger-final-season-attack-on-titan-shingeki-no-kyojin.jpg">
+    </div>
+</section>
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact Me</h2>
+    <form onsubmit="return validateForm()">
+        Name:<br>
+        <input type="text" id="name"><br><br>
+        Email:<br>
+        <input type="email" id="email"><br><br>
+        Message:<br>
+        <textarea id="message" rows="4"></textarea><br><br>
+        <button type="submit">Send</button>
+    </form>
+</section>
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Student Portfolio</p>
+</footer>
+<!-- JAVASCRIPT -->
+<script>
+    function showMessage()
+     {
+        alert("Welcome to my portfolio website!");
+    }
+    function validateForm()
+     {
+        let name = document.getElementById("name").value;
+        let email = document.getElementById("email").value;
+        let message = document.getElementById("message").value;
+        if (name === "" || email === "" || message === "") {
+            alert("All fields are required!");
+            return false;
+        }
+        alert("Form submitted successfully!");
+        return true;
+    }
+</script>
+</body>
+</html>
